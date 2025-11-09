@@ -128,19 +128,3 @@ Logs of all runs are appended to `run_summary.tsv`.
 | `--tsv` | Run multiple jobs from TSV file |
 
 ---
-
-## 🧰 Installation
-```bash
-pip install ete3 numpy
-```
-
----
-
-## 📜 License
-MIT License © 2025 – use and modify with attribution.
-
----
-
-## ✨ Citation
-> *generate_reassort_tree.py* (GitHub, 2025).  
-> A Python tool for generating reassorted phylogenetic trees using ETE3.
