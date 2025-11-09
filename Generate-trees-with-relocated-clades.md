@@ -16,8 +16,8 @@ Supports <strong>single runs</strong> and <strong>batch runs (via TSV)</strong> 
 <h3>Batch run (TSV)</h3>
 <p>Create <code>params.tsv</code>:</p>
 <pre><code class="language-tsv">tree	num_reassort	start	times	min_size	max_size	min_dist	max_dist	output
-input.treefile	3	1	3	1	5	0.2	0.5	runA
-input.treefile	5	10	2	2	6	0.3	0.6	runB
+input.treefile	3	1	5	1	5	0.0	0.2	test
+input.treefile	5	6	5	1	5	0.2	0.5	test
 </code></pre>
 <p>Run:</p>
 <pre><code class="language-bash">python generate_reassort_tree.py --tsv params.tsv
@@ -47,24 +47,6 @@ Option | Description
 -output | Output directory
 -start | Starting sample index (default 1)
 --tsv | Run multiple jobs from TSV file
-
-
-<hr>
-<h2>🧰 Installation</h2>
-<pre><code class="language-bash">pip install ete3 numpy
-</code></pre>
-<hr>
-<h2>📜 License</h2>
-<p>MIT License © 2025 – use and modify with attribution.</p>
-<hr>
-<h2>✨ Citation</h2>
-<blockquote>
-<p><em>generate_reassort_tree.py</em> (GitHub, 2025).<br>
-A Python tool for generating reassorted phylogenetic trees using ETE3.</p>
-</blockquote></body></html># 🧬 generate_reassort_tree.py
-
-A Python tool to generate **reassorted phylogenetic trees** from a reference tree using [[ETE3](http://etetoolkit.org/)](http://etetoolkit.org/).  
-Supports **single runs** and **batch runs (via TSV)** with automatic logging for reproducibility.
 
 ---
 
