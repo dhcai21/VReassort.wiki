@@ -1,3 +1,5 @@
+# Model Training Workflow
+
 This page describes how to train the **VReassort model** using simulated data. The training workflow consists of **three main steps**:
 
 1. Simulate training data  
@@ -13,8 +15,6 @@ The first step prepares the sequence and phylogenetic tree data used for model t
 ```bash
 python src/simulation.py -csv simulation/train_para_example.csv -do_msa -do_tree
 ```
-
-
 
 ## Arguments
 
@@ -41,6 +41,7 @@ python src/feature_training.py --main_folder simulation/train --output simulatio
 ```
 
 You should put all your simulation data to the main folder "simulation/train" (specify this in the train_para.csv file). For example:
+
 ```
 train/
 ├── train1/
@@ -56,7 +57,6 @@ train/
 │   └── sample10/
 └── train2/
 ```
-
 
 To view all options:
 
