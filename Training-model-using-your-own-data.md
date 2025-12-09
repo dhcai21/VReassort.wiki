@@ -8,7 +8,7 @@ This page describes how to train the **VReassort model** using simulated data. T
 
 ---
 
-## 🚀 Step 1: Simulate Training Data
+## 1️⃣ Step 1: Simulate Training Data
 
 The first step prepares the sequence and phylogenetic tree data used for model training.
 
@@ -34,7 +34,7 @@ After this step, the simulated data (including alignments and tree files) will b
 
 ---
 
-## 🚀 Step 2: Generate Feature Data
+## 2️⃣ Step 2: Generate Feature Data
 
 Once the simulation data are prepared, extract feature vectors required for model training.
 
@@ -94,7 +94,7 @@ This step generates a file named `simulation/train_feature.csv`, which will be u
 
 ---
 
-## 🚀 Step 3: Train the Model
+## 3️⃣ Step 3: Train the Model
 
 With features ready, train the neural network model.
 
@@ -143,22 +143,7 @@ The resulting model (`trained.pt`) can then be used for **reassortment detection
 
 ---
 
-## ✅ Summary of the Full Workflow
-
-```bash
-# 1. Simulate training data
-python src/simulation.py -csv simulation/train_para_example.csv -do_msa -do_tree
-
-# 2. Generate features for training
-python src/feature_training.py --main_folder simulation/train --output simulation/train_feature.csv
-
-# 3. Train the neural network model
-python src/model_training.py --feature simulation/train_feature.csv --output simulation/trained.pt
-```
-
----
-
-## 🚀 Output Structure Example
+## 4️⃣ Output Structure Example
 
 ```
 simulation/
@@ -185,3 +170,18 @@ simulation/
 Each `sample` folder contains segment tree files (e.g., `seg1.treefile`, `seg2.treefile`, etc.) generated during the simulation step.  
 
 When running feature extraction, set the `--main_folder` argument to the root folder containing all training batches (e.g., `simulation/train`).
+
+---
+
+## 🚀 Summary of the Full Workflow
+
+```bash
+# 1. Simulate training data
+python src/simulation.py -csv simulation/train_para_example.csv -do_msa -do_tree
+
+# 2. Generate features for training
+python src/feature_training.py --main_folder simulation/train --output simulation/train_feature.csv
+
+# 3. Train the neural network model
+python src/model_training.py --feature simulation/train_feature.csv --output simulation/trained.pt
+```
