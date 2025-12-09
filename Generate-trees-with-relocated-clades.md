@@ -22,7 +22,7 @@ python generate_reassort_tree.py \
 
 ### Batch Run (CSV)
 
-Create a file named `simulation/test_para.csv`:
+Modify the csv file named `simulation/test_para.csv`:
 
 ```
 tree	num_reassort	start	times	min_size	max_size	min_dist	max_dist	output
