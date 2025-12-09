@@ -28,7 +28,7 @@ python src/simulation.py -csv simulation/train_para_example.csv -do_msa -do_tree
 
 The file `simulation/train_para_example.csv` records all simulation parameter settings used for generating the synthetic training dataset.
 
-`simulation/train_para_setting.csv` records the simulation settings of one phylogenetic tree in this work. You may refer to this one when generating your data.
+The file `simulation/train_para_setting.csv` records the simulation settings of one phylogenetic tree in this work. You may refer to this one when generating your data.
 
 After this step, the simulated data (including alignments and tree files) will be stored under the `simulation/train/` directory.
 
