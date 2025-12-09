@@ -18,7 +18,7 @@ python src/simulation.py -csv simulation/train_para_example.csv -do_msa -do_tree
 
 
 
-### Arguments
+Arguments
 
 | Argument | Description |
 |-----------|-------------|
@@ -66,29 +66,29 @@ To view all options:
 python src/feature_training.py -h
 ```
 
-### Usage
+Usage
 
 ```
 usage: feature_training.py [-h] --main_folder MAIN_FOLDER [--output OUTPUT] [--thread THREAD] [--n_thres N_THRES]
                            [--b_thres1 B_THRES1] [--b_thres2 B_THRES2] [--vec_size VEC_SIZE] [--times TIMES]
 ```
 
-### Description
+Description
 
 This script processes subfolders of simulated data and generates a **training feature table** in CSV format.
 
-### Key Arguments
+Key Arguments
 
 | Argument | Default | Description |
 |-----------|----------|-------------|
 | `--main_folder` | — | Path to the main simulation folder (`main_folder/subfolder/samplex/seg1.treefile`). |
 | `--output` | `train_feature.csv` | Output CSV file name for the generated features. |
-| `--thread` | — | Number of threads for parallel processing. |
+| `--thread` | 8 | Number of threads for parallel processing. |
 | `--n_thres` | `20` | Minimum normalization cap boundary. |
 | `--b_thres1` | `0.0003` | Lower branch collapsing threshold. |
 | `--b_thres2` | `0.001` | Upper branch collapsing threshold. |
 | `--vec_size` | `40` | Feature vector size (input dimension for model). |
-| `--times` | `5` | Ratio of negative to positive strains (1:5). |
+| `--times` | `5` | Ratio of negative to positive strains (5:1). |
 
 This step generates a file named `simulation/train_feature.csv`, which will be used as input for model training.
 
@@ -108,7 +108,7 @@ To view all options:
 python src/model_training.py -h
 ```
 
-### Usage
+Usage
 
 ```
 usage: model_training.py [-h] --feature FEATURE [--output OUTPUT] [--input_size INPUT_SIZE]
@@ -119,7 +119,7 @@ usage: model_training.py [-h] --feature FEATURE [--output OUTPUT] [--input_size 
                          [--theta THETA] [--B B] [--vec_size VEC_SIZE]
 ```
 
-### Key Arguments
+Key Arguments
 
 | Argument | Default | Description |
 |-----------|----------|-------------|
