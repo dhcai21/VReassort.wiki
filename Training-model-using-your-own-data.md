@@ -6,7 +6,6 @@ This page describes how to train the **VReassort model** using simulated data. T
 2. Generate training features  
 3. Train the neural network model  
 
----
 
 ## 🚀 Step 1: Simulate Training Data
 
