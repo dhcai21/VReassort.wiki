@@ -16,7 +16,7 @@ python src/simulation.py -csv simulation/train_para_example.csv -do_msa -do_tree
 
 
 
-Arguments
+## Arguments
 
 | Argument | Description |
 |-----------|-------------|
@@ -71,11 +71,9 @@ usage: feature_training.py [-h] --main_folder MAIN_FOLDER [--output OUTPUT] [--t
                            [--b_thres1 B_THRES1] [--b_thres2 B_THRES2] [--vec_size VEC_SIZE] [--times TIMES]
 ```
 
-Description
-
 This script processes subfolders of simulated data and generates a **training feature table** in CSV format.
 
-Key Arguments
+## Key Arguments
 
 | Argument | Default | Description |
 |-----------|----------|-------------|
@@ -117,7 +115,7 @@ usage: model_training.py [-h] --feature FEATURE [--output OUTPUT] [--input_size 
                          [--theta THETA] [--B B] [--vec_size VEC_SIZE]
 ```
 
-Key Arguments
+## Key Arguments
 
 | Argument | Default | Description |
 |-----------|----------|-------------|
