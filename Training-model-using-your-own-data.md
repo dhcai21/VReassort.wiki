@@ -16,6 +16,8 @@ The first step prepares the sequence and phylogenetic tree data used for model t
 python src/simulation.py -csv simulation/train_para_example.csv -do_msa -do_tree
 ```
 
+
+
 ### Arguments
 
 | Argument | Description |
@@ -25,6 +27,8 @@ python src/simulation.py -csv simulation/train_para_example.csv -do_msa -do_tree
 | `-do_tree` | Generate phylogenetic trees for the simulated sequences. |
 
 The file `simulation/train_para_example.csv` records all simulation parameter settings used for generating the synthetic training dataset.
+
+`simulation/train_para_setting.csv` records the simulation settings of one phylogenetic tree in this work. You may refer to this one when generating your data.
 
 After this step, the simulated data (including alignments and tree files) will be stored under the `simulation/train/` directory.
 
@@ -37,6 +41,24 @@ Once the simulation data are prepared, extract feature vectors required for mode
 ```bash
 python src/feature_training.py --main_folder simulation/train --output simulation/train_feature.csv
 ```
+
+You should put all your simulation data to the main folder "simulation/train". For example:
+```
+train/
+├── train1/
+│   ├── sample1/
+│   ├── sample2/
+│   ├── sample3/
+│   ├── sample4/
+│   ├── sample5/
+│   ├── sample6/
+│   ├── sample7/
+│   ├── sample8/
+│   ├── sample9/
+│   └── sample10/
+└── train2/
+```
+
 
 To view all options:
 
@@ -138,17 +160,30 @@ python src/model_training.py --feature simulation/train_feature.csv --output sim
 
 ## 📂 Output Structure Example
 
+## 📂 Output Structure Example
+
 ```
 simulation/
 ├── train_para_example.csv
 ├── train/
-│   ├── sample_01/
-│   │   ├── seg1.treefile
-│   │   ├── seg2.treefile
-│   │   └── ...
-│   └── sample_02/
-│       ├── seg1.treefile
-│       └── seg2.treefile
-└── train_feature.csv
-trained.pt
+│   ├── train1/
+│   │   ├── sample1/
+│   │   │   ├── seg1.treefile
+│   │   │   ├── seg2.treefile
+│   │   │   └── ...
+│   │   ├── sample2/
+│   │   ├── sample3/
+│   │   ├── ...
+│   │   └── sample10/
+│   └── train2/
+│       ├── sample1/
+│       ├── sample2/
+│       ├── sample3/
+│       └── ...
+├── train_feature.csv
+└── trained.pt
 ```
+
+Each `sample` folder contains segment tree files (e.g., `seg1.treefile`, `seg2.treefile`, etc.) generated during the simulation step.  
+
+When running feature extraction, set the `--main_folder` argument to the root folder containing all training batches (e.g., `simulation/train`).
