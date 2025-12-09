@@ -40,7 +40,7 @@ Once the simulation data are prepared, extract feature vectors required for mode
 python src/feature_training.py --main_folder simulation/train --output simulation/train_feature.csv
 ```
 
-You should put all your simulation data to the main folder "simulation/train". For example:
+You should put all your simulation data to the main folder "simulation/train" (specify this in the train_para.csv file). For example:
 ```
 train/
 ├── train1/
