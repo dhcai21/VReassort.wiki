@@ -1,6 +1,7 @@
 # generate_reassort_tree.py
 
 A Python script to generate **reassorted phylogenetic trees** from a reference tree using [ETE3](http://etetoolkit.org/).  
+[ETE3](http://etetoolkit.org/) is a Python framework for the analysis and visualization of phylogenetic trees.  
 Supports **single runs** and **batch runs (via CSV)**.
 
 ---
@@ -13,7 +14,7 @@ Supports **single runs** and **batch runs (via CSV)**.
 python generate_reassort_tree.py \
   -tree input.treefile \
   -num_reassort 3 \
-  -times 5 \
+  -repeats 5 \
   -min_size 1 -max_size 5 \
   -min_dist 0.2 -max_dist 0.5 \
   -output test_run \
@@ -22,10 +23,10 @@ python generate_reassort_tree.py \
 
 ### Batch Run (CSV)
 
-Modify the csv file named `simulation/test_para.csv`:
+Prepare a CSV file named `simulation/test_para.csv`:
 
 ```
-tree	num_reassort	start	times	min_size	max_size	min_dist	max_dist	output
+tree	num_reassort	start	repeats	min_size	max_size	min_dist	max_dist	output
 input.treefile	3	1	5	1	5	0.0	0.2	test
 input.treefile	5	6	5	1	5	0.2	0.5	test
 ```
@@ -131,7 +132,7 @@ Sequence parameters:
 
 ```bash
 # Generate reassorted trees from a reference tree
-python generate_reassort_tree.py -tree input.treefile -num_reassort 3 -times 10 -output results -start 1
+python generate_reassort_tree.py -tree input.treefile -num_reassort 3 -repeats 10 -output results -start 1
 
 # Or run multiple simulations via CSV
 python generate_reassort_tree.py --csv simulation/test_para.csv
