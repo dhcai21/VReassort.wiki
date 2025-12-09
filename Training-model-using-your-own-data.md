@@ -6,7 +6,7 @@ This page describes how to train the **VReassort model** using simulated data. T
 
 ---
 
-# 1️⃣ Step 1: Simulate Training Data
+# Step 1: Simulate Training Data
 
 The first step prepares the sequence and phylogenetic tree data used for model training.
 
@@ -32,7 +32,7 @@ After this step, the simulated data (including alignments and tree files) will b
 
 ---
 
-# 2️⃣ Step 2: Generate Feature Data
+# Step 2: Generate Feature Data
 
 Once the simulation data are prepared, extract feature vectors required for model training.
 
@@ -92,7 +92,7 @@ This step generates a file named `simulation/train_feature.csv`, which will be u
 
 ---
 
-# 3️⃣ Step 3: Train the Model
+# Step 3: Train the Model
 
 With features ready, train the neural network model.
 
@@ -141,7 +141,7 @@ The resulting model (`trained.pt`) can then be used for **reassortment detection
 
 ---
 
-# 4️⃣ Output Structure Example
+# Output Structure Example
 
 ```
 simulation/
@@ -171,7 +171,7 @@ When running feature extraction, set the `--main_folder` argument to the root fo
 
 ---
 
-# 🚀 Summary of the Full Workflow
+# Summary of the Full Workflow
 
 ```bash
 # 1. Simulate training data
