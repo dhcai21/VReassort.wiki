@@ -1,4 +1,4 @@
-# 🧬 Model Training Workflow
+# Model Training Workflow
 
 This page describes how to train the **VReassort model** using simulated data. The training workflow consists of **three main steps**:
 
@@ -34,7 +34,7 @@ After this step, the simulated data (including alignments and tree files) will b
 
 ---
 
-## 🧩 Step 2: Generate Feature Data
+## 🚀 Step 2: Generate Feature Data
 
 Once the simulation data are prepared, extract feature vectors required for model training.
 
@@ -94,7 +94,7 @@ This step generates a file named `simulation/train_feature.csv`, which will be u
 
 ---
 
-## 🧠 Step 3: Train the Model
+## 🚀 Step 3: Train the Model
 
 With features ready, train the neural network model.
 
@@ -158,9 +158,7 @@ python src/model_training.py --feature simulation/train_feature.csv --output sim
 
 ---
 
-## 📂 Output Structure Example
-
-## 📂 Output Structure Example
+## 🚀 Output Structure Example
 
 ```
 simulation/
