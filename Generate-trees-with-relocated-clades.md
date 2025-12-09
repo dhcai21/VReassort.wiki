@@ -1,7 +1,7 @@
 # generate_reassort_tree.py
 
-A Python tool to generate **reassorted phylogenetic trees** from a reference tree using [ETE3](http://etetoolkit.org/).  
-Supports **single runs** and **batch runs (via TSV)** with automatic logging for reproducibility.
+A Python script to generate **reassorted phylogenetic trees** from a reference tree using [ETE3](http://etetoolkit.org/).  
+Supports **single runs** and **batch runs (via CSV)**.
 
 ---
 
